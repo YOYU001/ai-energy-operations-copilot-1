@@ -5,7 +5,7 @@ psycopg2-binary==2.9.13
 pandas==3.1.2
 python-multipart==0.0.34
 pytest==9.2.0
-httpx2==2.17.0
+httpx2==2.18.1
 
 # RAG spike (Step 6 Sub-step 2): PDF parsing + OCR
 # --extra-index-url below is required for the torch==2.13.0+cpu line to
